@@ -1,0 +1,16 @@
+
+### notfy,handler
+[http://blog.amedama.jp/entry/2015/09/01/214912](http://blog.amedama.jp/entry/2015/09/01/214912)
+
+### ファイル操作
+http://docs.ansible.com/ansible/list_of_files_modules.html
+#### ファイルコピー
+sample
+```
+- copy: >
+    src=foo.txt   # local file
+    dest=/tmp/foo.txt # remote file
+    owner=root
+    group=root
+    mode=0755
+```
