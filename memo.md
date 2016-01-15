@@ -1,5 +1,9 @@
 ### install to ec2
 ```
+$ sudo pip install ansible
+```
+yum だとpythonのバージョンと合わずうまく動かない事がある
+```
 $ sudo yum -y install ansible --enablerepo=epel
 ```
 
