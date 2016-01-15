@@ -1,3 +1,9 @@
+### 実行時に必要な設定
+実行サーバの/etc/hostsに対向サーバのホストを設定しないと<br>
+**Name or service not known**<br>
+のエラーになる
+
+
 ### install to ec2
 ```
 $ sudo pip install ansible
