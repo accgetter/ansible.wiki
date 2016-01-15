@@ -1,3 +1,7 @@
+### install to ec2
+```
+$ sudo yum -y install ansible --enablerepo=epel
+```
 
 ### notfy,handler
 [http://blog.amedama.jp/entry/2015/09/01/214912](http://blog.amedama.jp/entry/2015/09/01/214912)
