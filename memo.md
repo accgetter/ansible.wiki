@@ -7,7 +7,7 @@
 ### install to ec2
 ```
 $ sudo easy_install pip
-$ sudo pip install ansible
+$ sudo /usr/local/bin/pip install ansible==1.9.2
 ```
 yum だとpythonのバージョンと合わずうまく動かない事がある
 ```
